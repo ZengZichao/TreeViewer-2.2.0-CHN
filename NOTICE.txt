@@ -1,0 +1,54 @@
+TreeViewer 2.2.0 Chinese Localization
+TreeViewer 2.2.0 中文汉化修改版
+
+Original project: TreeViewer - Cross-platform software to draw phylogenetic trees
+Original author: Giorgio Bianchini, University of Bristol
+Original version: 2.2.0
+Modification date: 2026-11-26
+License: GNU Affero General Public License v3.0-only (AGPL-3.0-only)
+
+This distribution is a modified version of TreeViewer. It provides Chinese
+localization of the application, modules, documentation, and release materials.
+The original author and project do not endorse this modification.
+
+本发行版是 TreeViewer 的修改版本，提供程序、模块、文档和发布材料的中文本地化。
+修改日期为 2026-11-26。原作者及原项目不为此修改版背书。
+
+This source snapshot is the complete corresponding source code for this modified
+version, including these notices and the build scripts. The matching source and
+binary distributions are published from the same GitHub repository and release
+page:
+
+https://github.com/ZengZichao/TreeViewer-2.2.0-CHN
+https://github.com/ZengZichao/TreeViewer-2.2.0-CHN/releases
+
+The release page identifies the exact source revision and source-code asset.
+
+本源码快照即本修改版的完整对应源码，包括本声明和构建脚本。对应源码与二进制
+发行版在同一 GitHub 仓库及发布页面提供：
+
+https://github.com/ZengZichao/TreeViewer-2.2.0-CHN
+https://github.com/ZengZichao/TreeViewer-2.2.0-CHN/releases
+
+发布页面标明具体的源码修订和源码附件。
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, version 3.
+
+本程序是自由软件：您可以根据自由软件基金会发布的 GNU Affero General Public
+License（第 3 版）条款重新分发和/或修改本程序。
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License for more details.
+
+本程序的分发旨在提供实用功能，但不提供任何保证；甚至没有对适销性或特定用途
+适用性的默示保证。有关更多详细信息，请参阅 GNU Affero General Public License。
+
+The authoritative license text is LICENSE. Licence.rtf contains the upstream
+privacy and third-party summary. THIRD-PARTY-NOTICES.txt contains the notices
+and license references for components distributed with this version.
+
+权威许可文本为 LICENSE。Licence.rtf 包含上游隐私及第三方组件摘要；
+THIRD-PARTY-NOTICES.txt 包含本版本随附组件的通知和许可引用。

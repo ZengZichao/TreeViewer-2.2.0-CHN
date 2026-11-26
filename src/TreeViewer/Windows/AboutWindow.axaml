@@ -1,0 +1,67 @@
+<!--
+TreeViewer - Cross-platform software to draw phylogenetic trees
+Copyright (C) 2021  Giorgio Bianchini
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published by
+the Free Software Foundation, version 3.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+-->
+
+<local:ChildWindow xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TreeViewer;assembly=TreeViewer"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="TreeViewer.AboutWindow" SizeToContent="WidthAndHeight" CanResize="False"
+        FontFamily="resm:TreeViewer.Fonts.?assembly=TreeViewer#Open Sans" FontSize="13"
+        Title="关于" Classes="LightWindow" WindowStartupLocation="CenterScreen" TitleAlignment="Center">
+  <Window.Styles>
+    <Style Selector="TextBlock#GitHubTextBlock">
+      <Setter Property="Foreground" Value="#0072B2" />
+    </Style>
+    <Style Selector="TextBlock#GitHubTextBlock:pointerover">
+      <Setter Property="Foreground" Value="#4B98DC" />
+    </Style>
+  </Window.Styles>
+  <local:ChildWindow.Content>
+    <Grid Margin="10" Width="800">
+      <Grid.RowDefinitions>
+        <RowDefinition Height="250" />
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="Auto" />
+      </Grid.RowDefinitions>
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="1*" />
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="1*" />
+        <ColumnDefinition Width="Auto" />
+        <ColumnDefinition Width="1*" />
+      </Grid.ColumnDefinitions>
+      <Image Source="resm:TreeViewer.Assets.Banner.png?assembly=TreeViewer" Grid.ColumnSpan="5"></Image>
+      <StackPanel Orientation="Horizontal" Grid.Row="1" HorizontalAlignment="Center" Grid.Column="1">
+        <TextBlock Name="VersionTextBlock" FontSize="18" FontStyle="Italic" VerticalAlignment="Center">版本</TextBlock>
+        <Button Margin="10,0,0,0" Name="CheckUpdatesButton" FontSize="13">检查更新…</Button>
+      </StackPanel>
+      <TextBlock Name="GitHubTextBlock" FontSize="18" FontStyle="Italic" VerticalAlignment="Center" HorizontalAlignment="Center" Grid.Column="3" Grid.Row="1" TextDecorations="Underline" Cursor="Hand">https://treeviewer.org</TextBlock>
+      <TextBlock VerticalAlignment="Center" HorizontalAlignment="Center" Grid.ColumnSpan="5" Grid.Row="2" TextWrapping="Wrap" Margin="0,10,0,0" TextAlignment="Center">
+        本程序为 TreeViewer 2.2.0 中文汉化修改版（修改日期：2026-11-26）。上游作者：Giorgio Bianchini，University of Bristol。完整对应源码、许可及第三方声明见随附 NOTICE.txt 与 THIRD-PARTY-NOTICES.txt。
+        本程序是自由软件：您可以根据自由软件基金会发布的 GNU Affero General Public License（第 3 版）条款重新分发和/或修改本程序。
+      </TextBlock>
+      <TextBlock VerticalAlignment="Center" HorizontalAlignment="Center" Grid.ColumnSpan="5" Grid.Row="3" TextWrapping="Wrap"  Margin="0,10,0,0" TextAlignment="Center">
+        本程序的分发旨在提供实用功能，但不提供任何保证；甚至没有对适销性或特定用途适用性的默示保证。有关更多详细信息，请参阅 GNU Affero General Public License。
+      </TextBlock>
+      <Button Margin="0,10,0,0" Grid.Row="4" HorizontalAlignment="Center" Grid.ColumnSpan="5" Name="CloseButton" Classes="PlainButton" FontSize="13">关闭窗口</Button>
+    </Grid>
+  </local:ChildWindow.Content>
+</local:ChildWindow>

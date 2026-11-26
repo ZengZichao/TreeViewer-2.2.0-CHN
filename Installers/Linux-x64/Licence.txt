@@ -1,0 +1,33 @@
+欢迎使用 TreeViewer 安装程序！
+
+此脚本将复制程序文件、把 TreeViewer 添加到桌面菜单，并（可选）
+为 TreeViewer 可执行文件创建符号链接，以便从任何位置调用它们。
+
+╔══════════════════════════════════ 许可信息 ══════════════════════════════════╗
+║                                                                              ║
+║       TreeViewer - Cross-platform software to draw phylogenetic trees        ║
+║          Copyright © 2021  Giorgio Bianchini, University of Bristol          ║
+║                                                                              ║
+║ This program is free software: you can redistribute it and/or modify it      ║
+║ under the terms of the GNU Affero General Public License as published by the ║
+║ Free Software Foundation, version 3.                                         ║
+║                                                                              ║
+║ This program is distributed in the hope that it will be useful, but WITHOUT  ║
+║ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or        ║
+║ FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Affero General Public License ║
+║ for more details.                                                            ║
+║                                                                              ║
+║ You should have received a copy of the GNU Affero General Public License     ║
+║ along with this program.  If not, see <https://www.gnu.org/licenses/>.       ║
+║                                                                              ║
+║ Copyright for individual modules used by TreeViewer lies with the module     ║
+║ author(s). Licensing terms for individual modules may vary, but modules      ║
+║ distributed through the TreeViewer official repository are released under    ║
+║ the same licence as TreeViewer.                                              ║
+║                                                                              ║
+║ The full licence document for TreeViewer, including privacy information, is  ║
+║ available from                                                               ║
+║ <https://github.com/arklumpus/TreeViewer/blob/main/Licence.rtf>.             ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+

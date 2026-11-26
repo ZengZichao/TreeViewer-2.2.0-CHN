@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=TreeViewer
+Comment=查看系统发育树
+Icon=io.github.arklumpus.TreeViewer
+Exec=@PATHHERE@ %F
+Terminal=false
+MimeType=application/vnd.treeviewer.newick.tre;application/vnd.treeviewer.newick.tree;application/vnd.treeviewer.newick.treefile;application/vnd.treeviewer.newick.smap;application/vnd.treeviewer.newick.nwk;application/vnd.treeviewer.newick.nwka;application/vnd.treeviewer.binarytree.tbi;application/vnd.treeviewer.nexus.nex;application/vnd.treeviewer.revbayestreetrace.trees;application/vnd.treeviewer.ncbiasn.1.asn;application/vnd.treeviewer.ncbiasn.1.asnb;
+Categories=Education;Science;Biology;DataVisualization;Graphics;2DGraphics;VectorGraphics;
